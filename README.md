@@ -1,3 +1,3 @@
 # bluewallet-seed
 
-Bluewallet 
+Bluewallet Seed Phrase 
