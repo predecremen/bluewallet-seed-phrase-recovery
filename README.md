@@ -1,3 +1,3 @@
 # bluewallet-seed
 
-Bluewallet Seed Phrase Recovery repairs BIP39 checksums, searches 
+Bluewallet Seed Phrase Recovery repairs BIP39 checksums, searches for missing words, 
