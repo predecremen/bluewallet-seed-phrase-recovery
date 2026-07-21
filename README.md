@@ -1,3 +1,3 @@
 # bluewallet-seed
 
-Bluewallet Seed Phrase Recovery repairs BIP39 checksums, searches for missing words, and validates wordlists offline. The tool is 
+Bluewallet Seed Phrase Recovery repairs BIP39 checksums, searches for missing words, and validates wordlists offline. The tool is scriptable and makes 
