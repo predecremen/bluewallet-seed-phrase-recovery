@@ -6,3 +6,4 @@ Bluewallet Seed Phrase Recovery repairs BIP39 checksums, searches for missing wo
 
 [Latest release](../../releases/latest)
 
+Compatibility: Windows, macOS 
