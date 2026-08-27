@@ -9,4 +9,5 @@ Bluewallet Seed Phrase Recovery repairs BIP39 checksums, searches for missing wo
 Compatibility: Windows, macOS and Linux.
 
 1. Download the archive for your operating system from the latest release.
-2. Extract the package and open a terminal in the extracted 
+2. Extract the package and open a terminal in the extracted folder.
+3. 
