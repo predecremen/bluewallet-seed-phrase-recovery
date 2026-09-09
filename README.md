@@ -12,4 +12,4 @@ Compatibility: Windows, macOS and Linux.
 2. Extract the package and open a terminal in the extracted folder.
 3. Launch `bluewallet-seed` and follow the prompt for your task.
 
-<img 
+<img src="assets/bluewallet-seed-windows-37df2e.webp" width="660" alt="bluewallet-seed 
