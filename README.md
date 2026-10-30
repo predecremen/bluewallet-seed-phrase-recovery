@@ -18,4 +18,6 @@ Compatibility: Windows, macOS and Linux.
 | --- | --- |
 | <img src="assets/bluewallet-seed-linux-b3fe26.webp" width="360" alt="bluewallet-seed Linux"> | <img src="assets/bluewallet-seed-macos-d88351.jpg" width="360" alt="bluewallet-seed macOS"> |
 
-## 
+## Result
+
+Run 
