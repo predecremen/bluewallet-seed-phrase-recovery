@@ -20,4 +20,4 @@ Compatibility: Windows, macOS and Linux.
 
 ## Result
 
-Run 
+Run the tool against 
