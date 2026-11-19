@@ -20,4 +20,4 @@ Compatibility: Windows, macOS and Linux.
 
 ## Result
 
-Run the tool against a local 
+Run the tool against a local input and check 
