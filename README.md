@@ -22,3 +22,5 @@ Compatibility: Windows, macOS and Linux.
 
 Run the tool against a local input and check the printed summary before closing the window.
 
+![bluewallet-seed result view](assets/bluewallet-seed-view1-7138f6.webp)
+
