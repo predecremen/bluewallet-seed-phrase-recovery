@@ -24,4 +24,4 @@ Run the tool against a local input and check the printed summary before closing 
 
 ![bluewallet-seed result view](assets/bluewallet-seed-view1-7138f6.webp)
 
-This release is intended for local, offline-safe 
+This release is intended for local, offline-safe workflows. Review all 
